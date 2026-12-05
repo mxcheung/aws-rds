@@ -2,9 +2,29 @@
 
 # Deploy an RDS Instance
 
-Introduction
+# Introduction
 In this lab, you are asked to deploy a simple RDS instance. After completing this lab, students will have hands-on experience deploying a simple RDS instance using the AWS web console.
 
+# Deploy RDS Instance
+In the search bar on top of the AWS Management Console, enter rds to search for the RDS service.
+From the search results, select RDS.
+Click the Create database button.
+Under Chose a database creation method, select Standard create.
+Under Engine options, select PostgreSQL.
+Under Templates, select Dev/Test.
+Under Availability and durability, select Single DB instance.
+Under Master password, enter an easy-to-remember password of your choice.
+Type it again under Confirm master password.
+Under Instance configuration, select Burstable classes (includes t classes).
+
+# In the dropdown menu, select db.t3.medium.
+Under Storage, select General Purpose SSD (gp2) from the dropdown menu.
+Under Connectivity, select Connect to an EC2 compute resource.
+
+# In the EC2 instance dropdown menu, select the existing instance.
+Under DB subnet group, select Automatic setup.
+Under VPC security group (firewall), select Create new.
+Click the Create database button. This can take a few minutes to finish.
 
 
 ```
