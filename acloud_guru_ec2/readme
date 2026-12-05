@@ -16,3 +16,9 @@ Type "help" for help.
 
 postgres=>
 ```
+
+<!-- 
+This is a multi-line comment block.
+It will not be rendered in the final README view,
+though it remains visible in the raw source file.
+-->
