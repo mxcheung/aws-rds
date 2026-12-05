@@ -17,7 +17,7 @@ Under Master password, enter an easy-to-remember password of your choice.
 Type it again under Confirm master password.
 Under Instance configuration, select Burstable classes (includes t classes).
 
-## In the dropdown menu, select db.t3.medium.
+### In the dropdown menu, select db.t3.medium.
 Under Storage, select General Purpose SSD (gp2) from the dropdown menu.
 Under Connectivity, select Connect to an EC2 compute resource.
 
