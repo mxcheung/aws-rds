@@ -16,6 +16,15 @@ EC2_INSTANCE_ID=$(aws ec2 describe-instances \
 
 echo $EC2_INSTANCE_ID
 
+RDS_SG_ID=$(aws ec2 create-security-group \
+  --group-name rds-postgres-sg \
+  --description "Allow PostgreSQL from EC2" \
+  --vpc-id "$VPC_ID" \
+  --query GroupId \
+  --output text)
+
+echo "RDS Security Group: $RDS_SG_ID"
+
 
 echo "Creating security Group  app-sg --> aws elbv2 create-security-group"
 
