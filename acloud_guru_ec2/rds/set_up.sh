@@ -42,7 +42,7 @@ echo "Create the RDS Instance -> aws rds create-db-instance"
 
 # Create the RDS Instance
 CREATE_RDS_OUTPUT=$(aws rds create-db-instance \
-    --db-instance-identifier wordpress \
+    --db-instance-identifier postgres \
     --db-instance-class db.t3.medium \
     --db-name wordpress \
     --engine postgres \
