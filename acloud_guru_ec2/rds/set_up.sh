@@ -34,7 +34,7 @@ echo $RDS_KMS_KEY_ID
 
 echo "aws ec2 describe-security-groups -> database-sg"
 
-DATABASE_SG_ID=$(aws ec2 describe-security-groups --filters Name=group-name,Values=database-sg --query "SecurityGroups[0].GroupId" --output text)
+DATABASE_SG_ID=$(aws ec2 describe-security-groups --filters Name=group-name,Values=rds-postgres-sg --query "SecurityGroups[0].GroupId" --output text)
 
 echo $DATABASE_SG_ID
 
