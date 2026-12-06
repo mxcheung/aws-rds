@@ -25,6 +25,20 @@ RDS_SG_ID=$(aws ec2 create-security-group \
 
 echo "RDS Security Group: $RDS_SG_ID"
 
+EC2_SG_ID=$(aws ec2 describe-instances \
+  --instance-ids "$EC2_INSTANCE_ID" \
+  --query "Reservations[0].Instances[0].SecurityGroups[0].GroupId" \
+  --output text)
+
+aws ec2 authorize-security-group-ingress \
+  --group-id "$RDS_SG_ID" \
+  --protocol tcp \
+  --port 5432 \
+  --source-group "$EC2_SG_ID"
+
+
+  
+
 
 echo "Creating security Group  app-sg --> aws elbv2 create-security-group"
 
