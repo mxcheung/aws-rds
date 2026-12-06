@@ -30,10 +30,14 @@ EC2_SG_ID=$(aws ec2 describe-instances \
   --query "Reservations[0].Instances[0].SecurityGroups[0].GroupId" \
   --output text)
 
-aws ec2 authorize-security-group-ingress \
+INGRESS_RULE_ID=$(aws ec2 authorize-security-group-ingress \
   --group-id "$RDS_SG_ID" \
   --protocol tcp \
   --port 5432 \
-  --source-group "$EC2_SG_ID"
+  --source-group "$EC2_SG_ID" \
+  --query "SecurityGroupRules[0].SecurityGroupRuleId" \
+  --output text)
 
-  
+echo "Ingress Rule ID: $INGRESS_RULE_ID"
+
+
