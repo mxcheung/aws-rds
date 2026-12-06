@@ -45,8 +45,8 @@ CREATE_RDS_OUTPUT=$(aws rds create-db-instance \
     --db-instance-identifier wordpress \
     --db-instance-class db.t3.medium \
     --db-name wordpress \
-    --engine mysql \
-    --engine-version 8.0.46 \
+    --engine postgres \
+    --engine-version 17.7  \
     --storage-type gp2 \
     --allocated-storage 20 \
     --kms-key-id $RDS_KMS_KEY_ID \
