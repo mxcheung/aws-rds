@@ -54,14 +54,20 @@ postgres=>
 ```
 
 
+
+
+
 ```
-cloud_user@ip-10-0-0-101:~$ psql -U postgres -h postgres.cuclju7tfac6.us-east-1.rds.amazonaws.com postgres
+cloud_user@ip-10-0-0-101:~$ psql -U postgres -h postgres.cptghpaqdegs.us-east-1.rds.amazonaws.com postgres
 Password for user postgres:
-psql (15.2 (Ubuntu 15.2-1.pgdg18.04+1), server 17.7)
-WARNING: psql major version 15, server major version 17.
+psql (15.2 (Ubuntu 15.2-1.pgdg18.04+1), server 18.3)
+WARNING: psql major version 15, server major version 18.
          Some psql features might not work.
 SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, compression: off)
 Type "help" for help.
 
 postgres=>
 ```
+
+
+
