@@ -55,5 +55,5 @@ CREATE_RDS_OUTPUT=$(aws rds create-db-instance \
     --storage-encrypted \
     --backup-retention-period 0 \
     --vpc-security-group-ids $DATABASE_SG_ID \
-    --master-username dbadmin  \
+    --master-username postgres  \
     --manage-master-user-password)
