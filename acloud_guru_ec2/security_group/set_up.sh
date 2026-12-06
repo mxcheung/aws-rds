@@ -17,7 +17,7 @@ EC2_INSTANCE_ID=$(aws ec2 describe-instances \
 echo $EC2_INSTANCE_ID
 
 RDS_SG_ID=$(aws ec2 create-security-group \
-  --group-name rds-postgres-sg \
+  --group-name ec2-rds-1  \
   --description "Allow PostgreSQL from EC2" \
   --vpc-id "$VPC_ID" \
   --query GroupId \
