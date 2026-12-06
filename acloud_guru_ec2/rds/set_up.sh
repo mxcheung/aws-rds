@@ -43,11 +43,11 @@ echo "Create the RDS Instance -> aws rds create-db-instance"
 # Create the RDS Instance
 CREATE_RDS_OUTPUT=$(aws rds create-db-instance \
     --db-instance-identifier wordpress \
-    --db-instance-class db.t4g.micro \
+    --db-instance-class db.t3.medium \
     --db-name wordpress \
     --engine mysql \
     --engine-version 8.0.46 \
-    --storage-type gp3 \
+    --storage-type gp2 \
     --allocated-storage 20 \
     --kms-key-id $RDS_KMS_KEY_ID \
     --max-allocated-storage 1000 \
