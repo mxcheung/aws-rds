@@ -6,6 +6,17 @@ VPC_ID=$(aws ec2 describe-vpcs --query "Vpcs[?Tags[?Key=='Network' && Value=='Pu
 
 echo $VPC_ID
 
+EC2_INSTANCE_ID=$(aws ec2 describe-instances \
+  --filters \
+    "Name=tag:aws:cloudformation:logical-id,Values=PublicInstanceNode0" \
+    "Name=instance-state-name,Values=running" \
+  --query "Reservations[].Instances[].InstanceId" \
+  --output text \
+  --region us-east-1)
+
+echo $EC2_INSTANCE_ID
+
+
 echo "Creating security Group  app-sg --> aws elbv2 create-security-group"
 
 APP_SG_ID_OUTPUT=$(aws ec2 create-security-group \
