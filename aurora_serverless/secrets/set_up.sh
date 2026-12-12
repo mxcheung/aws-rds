@@ -11,8 +11,9 @@ SECRET_NAME="ServerlessDBSecret"
 SECRET_DESCRIPTION="Credentials for serverless DB"
 
 # Database Credentials
-DB_MASTER_USERNAME="<USERNAME>"
-DB_MASTER_PASSWORD="<SECURE_PASSWORD>"
+DB_MASTER_USERNAME="admin"
+DB_MASTER_PASSWORD="adminstrong12345"
+
 
 echo "Creating Secrets Manager secret..."
 
