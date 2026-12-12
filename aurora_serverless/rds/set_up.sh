@@ -16,7 +16,7 @@ DB_MASTER_USERNAME="admin"
 DB_MASTER_PASSWORD="adminstrong12345"
 
 # Network Configuration
-DB_SUBNET_GROUP_NAME="<DB_SUBNET_NAME>"
+DB_SUBNET_GROUP_NAME="serverlessdbsubnet"
 
 # Serverless v2 Scaling Configuration (ACUs)
 MIN_CAPACITY=2
