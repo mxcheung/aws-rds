@@ -35,7 +35,6 @@ aws rds create-db-cluster \
     --db-subnet-group-name "$DB_SUBNET_GROUP_NAME" \
     --serverless-v2-scaling-configuration \
         "MinCapacity=$MIN_CAPACITY,MaxCapacity=$MAX_CAPACITY" \
-    --enable-http-endpoint \
     --region "$AWS_REGION"
 
 echo "Creating Aurora Serverless v2 DB instance..."
