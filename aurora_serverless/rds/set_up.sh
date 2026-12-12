@@ -9,7 +9,8 @@ AWS_REGION="us-east-1"
 DB_CLUSTER_IDENTIFIER="serverlessdb"
 DB_INSTANCE_IDENTIFIER="serverlessdb-instance"
 DB_ENGINE="aurora-mysql"
-DB_ENGINE_VERSION="8.0.mysql_aurora.3.04.1"
+DB_ENGINE_VERSION="8.0.mysql_aurora.3.09.0"
+DB_ENGINE_MODE="provisioned"
 
 # Credentials
 DB_MASTER_USERNAME="admin"
