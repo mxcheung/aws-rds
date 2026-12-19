@@ -44,6 +44,10 @@ DB_CLUSTER_ARN=$(echo "$DB_CLUSTER_RESULT" | jq -r '.DBCluster.DBClusterArn')
 DB_CLUSTER_ENDPOINT=$(echo "$DB_CLUSTER_RESULT" | jq -r '.DBCluster.Endpoint')
 DB_CLUSTER_RESOURCE_ID=$(echo "$DB_CLUSTER_RESULT" | jq -r '.DBCluster.DbClusterResourceId')
 
+# Display cluster information
+echo "DB Cluster ARN       : $DB_CLUSTER_ARN"
+echo "DB Cluster Endpoint  : $DB_CLUSTER_ENDPOINT"
+echo "DB Cluster Resource ID: $DB_CLUSTER_RESOURCE_ID"
 
 
 echo "Creating Aurora Serverless v2 DB instance..."
