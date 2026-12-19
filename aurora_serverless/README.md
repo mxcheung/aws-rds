@@ -27,7 +27,7 @@ echo "SecretAccessKey: $secret_access_key"
 export MY_ENV_DIR="$HOME/environment"
 cd $MY_ENV_DIR/aws-ecs/word_press_ecs/
 . ./set_up.sh
-
+```
 
 
 # step 1 - quickstart
