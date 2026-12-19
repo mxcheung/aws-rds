@@ -8,8 +8,8 @@ Aurora Serverless is an excellent choice for your relational database workloads 
 
 # create aws_access_key_id and aws_secret_access_key via cloudshell
 ```
-git clone https://github.com/mxcheung/aws-rds
-cd /home/cloudshell-user/aws-ecs/word_press_ecs/user_credentials/
+git clone https://github.com/mxcheung/aws-rds.git
+cd /home/ec2-user/environment/aws-rds/aurora_serverless
 
 response=$(aws iam create-access-key --output json)
 
